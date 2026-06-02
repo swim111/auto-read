@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-read",
+  "version": "1.0.0",
+  "name": "Auto Read",
+  "description": "Press P to read crosshair target. Hover items in inventory to read aloud.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autoread.AutoReadMod"
+    ]
+  },
+  "accessWidener": "auto-read.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "26.1.2",
+    "java": ">=25",
+    "fabric-api": ">=0.149.1"
+  }
+}

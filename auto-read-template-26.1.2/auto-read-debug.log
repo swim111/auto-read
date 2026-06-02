@@ -1,0 +1,203 @@
+[17:21:26.978] === DebugLog initialized, file=C:\Users\19286\Desktop\auto-read-debug.log
+[17:21:26.978] onInitializeClient: START
+[17:21:26.981] onInitializeClient: commands done, registering screen events
+[17:21:26.982] onInitializeClient: DONE
+[17:21:56.590] Commands registered
+[17:21:57.490] Window handle: 1819761639120
+[17:22:01.578] O+P combo pressed, reading crosshair
+[17:22:01.580] TTSManager static init, platform=WIN
+[17:22:01.582] speak DROPPED (no bridge): ²Ý·½¿é
+[17:22:01.582] startWin: begin
+[17:22:01.584] startWin: wrote JS bridge to C:\Users\19286\Desktop\.minecraft\versions\26.1.2-Fabric 0.19.3\auto-read\tts_bridge.js
+[17:22:01.597] startWin: cscript process started, charset=GBK
+[17:22:01.597] TTS bridge started OK
+[17:22:02.033] O+P combo pressed, reading crosshair
+[17:22:02.676] O+P combo pressed, reading crosshair
+[17:22:03.083] O+P combo pressed, reading crosshair
+[17:22:03.879] O+P combo pressed, reading crosshair
+[17:22:04.232] O+P combo pressed, reading crosshair
+[17:22:04.677] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[17:22:04.677] AFTER_INIT: button added at x=111 y=210
+[17:22:09.834] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[17:22:09.835] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:22:09.835] AFTER_INIT: button added at x=111 y=210
+[17:22:11.316] Config button clicked
+[17:22:11.321] ConfigScreen.init: w=427 h=240
+[17:22:15.087] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[17:22:15.087] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:22:15.087] AFTER_INIT: button added at x=111 y=210
+[17:28:02.680] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:02.680] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:02.680] AFTER_INIT: button added at x=111 y=219
+[17:28:17.327] O+P combo pressed, reading crosshair
+[17:28:18.715] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:18.716] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:18.716] AFTER_INIT: button added at x=111 y=219
+[17:28:19.562] Config button clicked
+[17:28:19.562] ConfigScreen.init: w=427 h=249
+[17:28:23.120] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:23.121] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:23.121] AFTER_INIT: button added at x=111 y=219
+[17:28:34.116] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:34.116] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:34.116] AFTER_INIT: button added at x=111 y=219
+[17:28:42.291] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:42.291] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:42.291] AFTER_INIT: button added at x=111 y=219
+[17:28:57.989] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:57.990] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:57.990] AFTER_INIT: button added at x=111 y=219
+[17:28:58.832] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:28:58.832] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:28:58.832] AFTER_INIT: button added at x=111 y=219
+[17:29:05.289] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[17:29:05.290] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[17:29:05.290] AFTER_INIT: button added at x=111 y=219
+[18:04:16.232] Config button clicked
+[18:04:16.234] ConfigScreen.init: w=427 h=249
+[18:04:19.015] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[18:04:19.016] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:04:19.016] AFTER_INIT: button added at x=111 y=219
+[18:06:39.237] === DebugLog initialized, file=C:\Users\19286\Desktop\auto-read-debug.log
+[18:06:39.238] onInitializeClient: START
+[18:06:39.240] onInitializeClient: commands done, registering screen events
+[18:06:39.243] onInitializeClient: DONE
+[18:06:54.814] Commands registered
+[18:06:55.084] Window handle: 1948965581456
+[18:06:59.923] O+P combo pressed, reading crosshair
+[18:06:59.925] TTSManager static init, platform=WIN
+[18:06:59.926] startWin: begin
+[18:06:59.927] startWin: wrote PS bridge to C:\Users\19286\Desktop\.minecraft\versions\26.1.2-Fabric 0.19.3\auto-read\tts_bridge.ps1
+[18:06:59.942] startWin: PowerShell started, encoding=UTF-8
+[18:06:59.942] TTS bridge started OK
+[18:06:59.977] speak: ²Ý·½¿é
+[18:07:00.679] O+P combo pressed, reading crosshair
+[18:07:00.679] speak: ²Ý·½¿é
+[18:07:00.942] startWin: PowerShell alive after 1s
+[18:07:01.174] O+P combo pressed, reading crosshair
+[18:07:01.174] speak: ²Ý·½¿é
+[18:07:01.528] O+P combo pressed, reading crosshair
+[18:07:01.528] speak: ²Ý·½¿é
+[18:07:02.426] O+P combo pressed, reading crosshair
+[18:07:02.426] speak: ²Ý·½¿é
+[18:07:03.879] O+P combo pressed, reading crosshair
+[18:07:03.879] speak: ²Ý·½¿é
+[18:07:05.308] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[18:07:05.309] AFTER_INIT: button added at x=111 y=210
+[18:07:07.081] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:07:07.138] speak: °×èëÄ¾Â¥ÌÝ
+[18:07:07.592] speak: °×èëÄ¾°å
+[18:07:07.687] speak: ÔÆÉ¼Ä¾Õ¤À¸
+[18:07:10.885] speak: ÔÆÉ¼Ä¾Õ¤À¸ÃÅ
+[18:07:11.186] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:07:13.292] speak: ÔÆÉ¼Ä¾»î°åÃÅ
+[18:07:15.338] speak: ÔÆÉ¼Ä¾Ñ¹Á¦°å
+[18:07:18.538] speak: È¥Æ¤ÔÆÉ¼Ô­Ä¾
+[18:07:21.191] speak: ÔÆÉ¼Ä¾
+[18:07:22.693] speak: ÔÆÉ¼Ô­Ä¾
+[18:07:24.390] speak: ÏðÄ¾°´Å¥
+[18:07:27.186] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:07:27.236] speak: ´ÔÁÖÄ¾°å
+[18:07:39.661] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[18:07:39.661] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:07:39.661] AFTER_INIT: button added at x=111 y=210
+[18:07:42.283] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[18:07:42.283] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:07:42.284] AFTER_INIT: button added at x=111 y=210
+[18:07:43.214] Config button clicked
+[18:07:43.217] ConfigScreen.init: w=427 h=240
+[18:07:43.541] speak: 100
+[18:07:43.592] speak: 1±¶
+[18:07:45.471] speak: 1±¶
+[18:07:45.897] speak: 100
+[18:07:46.375] speak: 70
+[18:08:09.119] AFTER_INIT: PauseScreen w=427 h=240 sw=427 sh=240
+[18:08:09.119] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:08:09.120] AFTER_INIT: button added at x=111 y=210
+[18:08:10.376] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[18:08:10.376] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:08:10.376] AFTER_INIT: button added at x=111 y=219
+[18:08:16.691] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:08:41.390] speak: ÔÆÉ¼Ä¾»î°åÃÅ
+[18:08:41.891] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:08:45.230] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[18:08:45.230] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:08:45.230] AFTER_INIT: button added at x=111 y=219
+[18:08:46.774] Config button clicked
+[18:08:46.775] ConfigScreen.init: w=427 h=249
+[18:08:47.514] speak: 76
+[18:08:47.823] speak: 58
+[18:08:48.962] speak: 87
+[18:08:50.894] speak: 87
+[18:08:50.986] speak: 100
+[18:08:51.486] speak: 100
+[18:08:53.109] speak: 1±¶
+[18:08:53.375] speak: 1.5
+[18:08:54.900] speak: 1.0
+[18:08:55.740] speak: 100
+[18:09:29.965] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[18:09:29.967] AFTER_INIT: pauseButtonAdded=true but button not found in children, re-adding
+[18:09:29.967] AFTER_INIT: button added at x=111 y=219
+[18:12:12.012] === DebugLog initialized, file=C:\Users\19286\Desktop\auto-read-debug.log
+[18:12:12.012] onInitializeClient: START
+[18:12:12.013] onInitializeClient: commands done, registering screen events
+[18:12:12.016] onInitializeClient: DONE
+[18:12:55.356] Commands registered
+[18:12:55.754] Window handle: 1964330796208
+[18:13:03.321] TTSManager static init, platform=WIN
+[18:13:03.322] startWin: begin
+[18:13:03.323] startWin: wrote PS bridge to C:\Users\19286\Desktop\.minecraft\versions\26.1.2-Fabric 0.19.3\auto-read\tts_bridge.ps1
+[18:13:03.339] startWin: PowerShell started, encoding=UTF-8
+[18:13:03.339] TTS bridge started OK
+[18:13:03.374] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:13:03.384] speak: ÔÆÉ¼Ä¾»î°åÃÅ
+[18:13:03.434] speak: °×èëÄ¾Ì¨½×
+[18:13:03.585] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:03.634] speak: °×èëÄ¾°å
+[18:13:03.837] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:13:03.888] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:04.085] speak: °×èëÄ¾Ì¨½×
+[18:13:04.132] speak: È¥Æ¤´ÔÁÖÄ¾
+[18:13:04.340] startWin: PowerShell alive after 1s
+[18:13:10.083] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:13:10.335] speak: ÔÆÉ¼Ä¾»î°åÃÅ
+[18:13:10.487] speak: °×èëÄ¾Ì¨½×
+[18:13:10.538] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:10.789] speak: °×èëÄ¾Ì¨½×
+[18:13:10.831] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:10.882] speak: °×èëÄ¾°å
+[18:13:11.184] speak: È¥Æ¤°×èëÄ¾
+[18:13:11.235] speak: È¥Æ¤°×èëÔ­Ä¾
+[18:13:11.639] speak: È¥Æ¤°×èëÄ¾
+[18:13:11.731] speak: °×èëÄ¾°å
+[18:13:11.932] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:12.083] speak: °×èëÄ¾Ì¨½×
+[18:13:12.437] speak: °×èëÄ¾Õ¤À¸
+[18:13:12.933] speak: °×èëÄ¾Õ¤À¸ÃÅ
+[18:13:13.235] speak: ´ÔÁÖÄ¾°å
+[18:13:15.538] speak: ´ÔÁÖÄ¾
+[18:13:15.588] speak: °×èëÄ¾Â¥ÌÝ
+[18:13:15.631] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:13:40.188] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:13:48.240] speak: ÔÆÉ¼Ä¾°´Å¥
+[18:13:48.286] speak: °×èëÔ­Ä¾
+[18:15:00.687] speak: ´ÔÁÖÄ¾
+[18:15:01.738] speak: ´ÔÁÖÔ­Ä¾
+[18:15:03.436] speak: °×èëÄ¾°å
+[18:15:03.536] speak: ÔÆÉ¼Ä¾Õ¤À¸ÃÅ
+[18:15:03.588] speak: ÔÆÉ¼Ô­Ä¾
+[18:15:03.689] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:15:03.740] speak: °×èëÄ¾Â¥ÌÝ
+[18:15:03.832] speak: °×èëÄ¾°å
+[18:15:03.934] speak: ÔÆÉ¼Ä¾Õ¤À¸ÃÅ
+[18:15:03.985] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:15:04.085] speak: °×èëÄ¾Â¥ÌÝ
+[18:15:04.135] speak: °×èëÄ¾°å
+[18:15:04.235] speak: È¥Æ¤°×èëÄ¾
+[18:15:04.287] speak: ÔÆÉ¼Ä¾Õ¤À¸ÃÅ
+[18:15:04.388] speak: ÔÆÉ¼Ä¾ÃÅ
+[18:15:04.432] speak: °×èëÄ¾Â¥ÌÝ
+[18:15:04.539] speak: °×èëÄ¾°å
+[18:15:04.639] speak: ÔÆÉ¼Ä¾Õ¤À¸ÃÅ
+[18:15:26.212] AFTER_INIT: PauseScreen w=427 h=249 sw=427 sh=249
+[18:15:26.214] AFTER_INIT: button added at x=111 y=219
